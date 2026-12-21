@@ -1,0 +1,1 @@
+# No external packages - uses Python built-in http.server only
